@@ -1207,5 +1207,6 @@
 "{0} days free": "{0} دن مفت",
 "<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} دن مفت</t0><t1>سرمایہ کار لبھ رہیا واں</t1>",
 "{0} days free · looking for investors": "{0} دن مفت · سرمایہ کاراں دی بھال اے",
-"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>لانچ والے دن دی چیک لسٹ کاپی کرو</t0><t1>کٹ GitHub توں لوو <t2/></t1><t3>فیلڈ گائیڈ <t4/></t3>"
+"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>لانچ والے دن دی چیک لسٹ کاپی کرو</t0><t1>کٹ GitHub توں لوو <t2/></t1><t3>فیلڈ گائیڈ <t4/></t3>",
+"The Full Report came out on Sunday {0} November, with the Product Hunt points for every launch, stars and what I learned.": "ہر لانچ دے پروڈکٹ ہنٹ پوائنٹس، سٹارز تے جو کجھ میں سکھیا، اوس نال پوری رپورٹ ایتوار {0} نومبر نوں آ گئی سی۔"
 }

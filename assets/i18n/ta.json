@@ -1207,5 +1207,6 @@
 "{0} days free": "{0} நாட்கள் இலவசம்",
 "<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} நாட்கள் இலவசம்</t0><t1>முதலீட்டாளர்களைத் தேடுகிறோம்</t1>",
 "{0} days free · looking for investors": "{0} நாட்கள் இலவசம் · முதலீட்டாளர்களைத் தேடுகிறேன்",
-"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>வெளியீட்டு நாள் சரிபார்ப்புப் பட்டியலை நகலெடுங்கள்</t0><t1>GitHub-இல் கிட்டைப் பெறுங்கள் <t2/></t1><t3>வழிகாட்டி <t4/></t3>"
+"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>வெளியீட்டு நாள் சரிபார்ப்புப் பட்டியலை நகலெடுங்கள்</t0><t1>GitHub-இல் கிட்டைப் பெறுங்கள் <t2/></t1><t3>வழிகாட்டி <t4/></t3>",
+"The Full Report came out on Sunday {0} November, with the Product Hunt points for every launch, stars and what I learned.": "ஒவ்வொரு அறிமுகத்துக்கான Product Hunt புள்ளிகள், நட்சத்திரங்கள் மற்றும் நான் கற்றுக்கொண்டவை அடங்கிய முழு அறிக்கை ஞாயிறு {0} நவம்பர் அன்று வெளியானது."
 }
