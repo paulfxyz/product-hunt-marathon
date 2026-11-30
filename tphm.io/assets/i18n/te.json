@@ -1207,5 +1207,6 @@
 "{0} days free": "{0} రోజులు ఉచితం",
 "<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} రోజులు ఉచితం</t0><t1>పెట్టుబడిదారుల కోసం చూస్తున్నాను</t1>",
 "{0} days free · looking for investors": "{0} రోజులు ఉచితం · పెట్టుబడిదారుల కోసం వెతుకుతున్నాను",
-"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>లాంచ్-డే చెక్‌లిస్ట్‌ను కాపీ చేయండి</t0><t1>GitHubలో కిట్ పొందండి <t2/></t1><t3>ఫీల్డ్ గైడ్ <t4/></t3>"
+"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>లాంచ్-డే చెక్‌లిస్ట్‌ను కాపీ చేయండి</t0><t1>GitHubలో కిట్ పొందండి <t2/></t1><t3>ఫీల్డ్ గైడ్ <t4/></t3>",
+"The Full Report came out on Sunday {0} November, with the Product Hunt points for every launch, stars and what I learned.": "ప్రతి లాంచ్‌కు Product Hunt పాయింట్లు, స్టార్లు, నేను నేర్చుకున్నవన్నీ ఉన్న పూర్తి నివేదిక ఆదివారం {0} నవంబర్‌న వచ్చింది."
 }

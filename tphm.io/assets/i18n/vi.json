@@ -1207,5 +1207,6 @@
 "{0} days free": "Dùng thử miễn phí {0} ngày",
 "<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>Dùng thử miễn phí {0} ngày</t0><t1>Đang tìm nhà đầu tư</t1>",
 "{0} days free · looking for investors": "Dùng thử miễn phí {0} ngày · Đang tìm nhà đầu tư",
-"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>Sao chép checklist ngày ra mắt</t0><t1>Lấy bộ công cụ trên GitHub <t2/></t1><t3>Cẩm nang thực địa <t4/></t3>"
+"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>Sao chép checklist ngày ra mắt</t0><t1>Lấy bộ công cụ trên GitHub <t2/></t1><t3>Cẩm nang thực địa <t4/></t3>",
+"The Full Report came out on Sunday {0} November, with the Product Hunt points for every launch, stars and what I learned.": "Báo cáo đầy đủ, gồm điểm Product Hunt cho mỗi lần ra mắt, số sao và những gì mình đúc kết được, đã ra mắt vào CN, {0} tháng 11."
 }

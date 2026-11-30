@@ -1207,5 +1207,6 @@
 "{0} days free": "{0} giorni gratis",
 "<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} giorni gratis</t0><t1>Cerco investitori</t1>",
 "{0} days free · looking for investors": "{0} giorni gratis · Cerco investitori",
-"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>Copia la checklist del giorno del lancio</t0><t1>Scarica il kit da GitHub <t2/></t1><t3>Guida pratica <t4/></t3>"
+"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>Copia la checklist del giorno del lancio</t0><t1>Scarica il kit da GitHub <t2/></t1><t3>Guida pratica <t4/></t3>",
+"The Full Report came out on Sunday {0} November, with the Product Hunt points for every launch, stars and what I learned.": "Il report completo, con i punti su Product Hunt di ogni lancio, le stelle e quello che ho imparato, è uscito domenica {0} novembre."
 }

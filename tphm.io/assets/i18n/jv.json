@@ -1207,5 +1207,6 @@
 "{0} days free": "{0} dina gratis",
 "<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} dina gratis</t0><t1>Nggoleki investor</t1>",
 "{0} days free · looking for investors": "{0} dina gratis · Nggoleki investor",
-"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>Salin daftar cek dina rilis</t0><t1>Jupuk kit-e ing GitHub <t2/></t1><t3>Pandhuan lapangan <t4/></t3>"
+"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>Salin daftar cek dina rilis</t0><t1>Jupuk kit-e ing GitHub <t2/></t1><t3>Pandhuan lapangan <t4/></t3>",
+"The Full Report came out on Sunday {0} November, with the Product Hunt points for every launch, stars and what I learned.": "Laporan Lengkap metu dina Minggu {0} November, ngemot poin Product Hunt kanggo saben rilis, lintang lan apa sing tak sinaoni."
 }

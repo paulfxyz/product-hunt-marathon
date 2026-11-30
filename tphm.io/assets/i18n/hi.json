@@ -1207,5 +1207,6 @@
 "{0} days free": "{0} दिन मुफ़्त",
 "<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} दिन मुफ़्त</t0><t1>निवेशकों की तलाश है</t1>",
 "{0} days free · looking for investors": "{0} दिन मुफ़्त · निवेशकों की तलाश है",
-"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>लॉन्च-डे चेकलिस्ट कॉपी करें</t0><t1>GitHub पर किट पाएं <t2/></t1><t3>फ़ील्ड गाइड <t4/></t3>"
+"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>लॉन्च-डे चेकलिस्ट कॉपी करें</t0><t1>GitHub पर किट पाएं <t2/></t1><t3>फ़ील्ड गाइड <t4/></t3>",
+"The Full Report came out on Sunday {0} November, with the Product Hunt points for every launch, stars and what I learned.": "पूरी रिपोर्ट रविवार {0} नवंबर को आई, जिसमें हर लॉन्च के Product Hunt पॉइंट, स्टार और मैंने जो कुछ सीखा, सब शामिल है।"
 }
