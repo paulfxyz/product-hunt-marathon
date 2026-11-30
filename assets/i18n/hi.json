@@ -1206,5 +1206,6 @@
 "AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "AI सर्च विज़िबिलिटी और SEO एक ही जगह पर। देखें कि ChatGPT, Perplexity और Gemini आपके ब्रांड के बारे में क्या कहते हैं, अपनी Google रैंक ट्रैक करें और उसे बेहतर बनाने का प्लान पाएं।",
 "{0} days free": "{0} दिन मुफ़्त",
 "<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} दिन मुफ़्त</t0><t1>निवेशकों की तलाश है</t1>",
-"{0} days free · looking for investors": "{0} दिन मुफ़्त · निवेशकों की तलाश है"
+"{0} days free · looking for investors": "{0} दिन मुफ़्त · निवेशकों की तलाश है",
+"<t0>Copy the launch-day checklist</t0><t1>Get the kit on GitHub <t2/></t1><t3>Field guide <t4/></t3>": "<t0>लॉन्च-डे चेकलिस्ट कॉपी करें</t0><t1>GitHub पर किट पाएं <t2/></t1><t3>फ़ील्ड गाइड <t4/></t3>"
 }
