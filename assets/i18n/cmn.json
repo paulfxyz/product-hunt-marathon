@@ -1408,5 +1408,10 @@
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "“开源、免费的成果，至少应该获得与那些付费买量推广的商业发布相当的关注。”",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”<t0>Paul Fleury · Field notes</t0>": "“开源、免费的成果，至少应该得到与那些靠付费推广支撑的商业发布同等的关注度。”<t0>Paul Fleury · 现场笔记</t0>",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>历次迭代中的 AI token、工时与其他算力、营销以及托管成本。并非售价。</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>历次迭代中的 AI token、工时与其他算力、营销以及托管成本。并非售价。</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "一个应用搞定客服收件箱与社交发帖。AI 使用您自备的密钥起草每条回复。未经您确认批准，不会发出任何内容。",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "AI 搜索可见度与 SEO 一站搞定。实时了解 ChatGPT、Perplexity 和 Gemini 如何提及您的品牌，追踪 Google 排名，并获取优化方案。",
+"{0} days free": "免费试用 {0} 天",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>免费试用 {0} 天</t0><t1>正在寻找投资人</t1>",
+"{0} days free · looking for investors": "免费试用 {0} 天 · 寻找投资人"
 }

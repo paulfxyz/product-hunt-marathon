@@ -1195,5 +1195,10 @@
 "· log closed Sat {0} Nov": "· گزارش روزانه شنبه {0} نوامبر بسته شد",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "«کارهای متن‌باز و رایگان دست‌کم سزاوار همان توجهی هستند که به انتشارهای تجاری با تبلیغات پولی نشان می‌دهیم.»",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>توکن‌های هوش مصنوعی، ساعت‌ها و سایر توان محاسباتی، بازاریابی و میزبانی در طول هر تکرار. قیمت نیست.</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>توکن‌های هوش مصنوعی، ساعت‌ها و سایر توان محاسباتی، بازاریابی و میزبانی در طول هر تکرار. قیمت نیست.</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "صندوق پشتیبانی و انتشار در شبکه‌های اجتماعی، در یک برنامه. هوش مصنوعی با کلید اختصاصی خودتان پاسخ‌ها را پیش‌نویس می‌کند. تا تأیید نکنید هیچ پیامی ارسال نمی‌شود.",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "دیده‌شدن در موتورهای جستجوی هوش مصنوعی و سئو در یک جا. ببینید ChatGPT، Perplexity و Gemini درباره برندتان چه می‌گویند، رتبه گوگل خود را زیر نظر بگیرید و برنامه بهبود آن را دریافت کنید.",
+"{0} days free": "{0} روز رایگان",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} روز رایگان</t0><t1>در جستجوی سرمایه‌گذار</t1>",
+"{0} days free · looking for investors": "{0} روز رایگان · به‌دنبال سرمایه‌گذار"
 }

@@ -1195,5 +1195,10 @@
 "· log closed Sat {0} Nov": "· an rufe rikodi Asa {0} Nuw",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "“Aikin buɗaɗɗen tushe kuma kyauta ya cancanci aƙalla irin kulawar da muke ba ƙaddamarwa ta kasuwanci da aka biya kuɗi don tallata ta.”",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>Alamomin AI, sa'o'i da sauran kwamfuta, tallace-tallace da ajiya a intanet a duk sabuntawa. Ba farashi ba ne.</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>Alamomin AI, sa'o'i da sauran kwamfuta, tallace-tallace da ajiya a intanet a duk sabuntawa. Ba farashi ba ne.</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "Akwatin saƙon taimako da wallafa a social media a manhaja guda. AI na tsara kowace amsa ta amfani da maɓallin kanka. Ba za a aika komai ba har sai ka amince.",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "Ficewar binciken AI da SEO a waje ɗaya. Kalli yadda ChatGPT, Perplexity da Gemini ke magana a kan alamarku, bibiyi matsayinku a Google sannan ka samu tsarin inganta shi.",
+"{0} days free": "Kwanaki {0} kyauta",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>Kwanaki {0} kyauta</t0><t1>Ina neman masu zuba jari</t1>",
+"{0} days free · looking for investors": "Kwanaki {0} kyauta · Ina neman masu zuba jari"
 }

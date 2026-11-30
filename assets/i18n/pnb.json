@@ -1195,5 +1195,10 @@
 "· log closed Sat {0} Nov": "· لاگ چھنچھن {0} نومبر نوں بند ہویا",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "“اوپن سورس تے مفت کم نوں گھٹ توں گھٹ اوہناں دھیان ملنا چاہیدا اے جیڑا اسیں پیسے دے زور والے کمرشل لانچاں نوں دیندے آں۔”",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>ہر چکر وچ AI ٹوکن، گھنٹے تے ہور کمپیوٹ، مارکیٹنگ تے ہوسٹنگ۔ ایہ کوئی قیمت نہیں۔</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>ہر چکر وچ AI ٹوکن، گھنٹے تے ہور کمپیوٹ، مارکیٹنگ تے ہوسٹنگ۔ ایہ کوئی قیمت نہیں۔</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "سپورٹ ان باکس تے سوشل پوسٹنگ اکو ایپ وچ۔ AI تہاڈی اپنی کی (key) نال ہر جواب تیار کردا اے۔ جدوں تک تسیں منظور نہ کرو کجھ وی نہیں بھیجیا جاندا۔",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "AI سرچ تے SEO ہن اکو تھاں تے۔ ویکھو ChatGPT، Perplexity تے Gemini تہاڈے برانڈ بارے کی کیندے نیں، اپنا Google رینک ٹریک کرو تے اینوں بہتر کرن لئی پلان پاؤ۔",
+"{0} days free": "{0} دن مفت",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} دن مفت</t0><t1>سرمایہ کار لبھ رہیا واں</t1>",
+"{0} days free · looking for investors": "{0} دن مفت · سرمایہ کاراں دی بھال اے"
 }

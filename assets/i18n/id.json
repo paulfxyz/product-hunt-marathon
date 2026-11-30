@@ -1195,5 +1195,10 @@
 "· log closed Sat {0} Nov": "· log ditutup Sab {0} Nov",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "“Karya open-source yang gratis layak mendapat perhatian setidaknya sebesar yang kita berikan pada peluncuran komersial yang didorong promosi berbayar.”",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>Token AI, jam kerja dan komputasi lainnya, pemasaran, serta hosting di seluruh iterasi. Bukan harga jual.</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>Token AI, jam kerja dan komputasi lainnya, pemasaran, serta hosting di seluruh iterasi. Bukan harga jual.</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "Kotak masuk bantuan dan unggahan media sosial dalam satu aplikasi. AI menyusun draf setiap balasan dengan API key milik Anda. Tidak ada yang terkirim sebelum Anda setujui.",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "Visibilitas pencarian AI dan SEO di satu tempat. Pantau bagaimana ChatGPT, Perplexity, dan Gemini membicarakan merek Anda, lacak peringkat Google, dan dapatkan rencana untuk meningkatkannya.",
+"{0} days free": "{0} hari gratis",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} hari gratis</t0><t1>Mencari investor</t1>",
+"{0} days free · looking for investors": "{0} hari gratis · Mencari investor"
 }

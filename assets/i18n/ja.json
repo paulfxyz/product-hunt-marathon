@@ -1195,5 +1195,10 @@
 "· log closed Sat {0} Nov": "· 11月{0}日（土）に記録終了",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "「オープンソースで無料の活動にも、有料の後押しがある商用ローンチと同じくらいの注目が、少なくとも払われてよいはずです。」",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>全イテレーションを通じたAIトークン、時間や計算リソース、マーケティング、ホスティングの合計。販売価格ではありません。</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>全イテレーションを通じたAIトークン、時間や計算リソース、マーケティング、ホスティングの合計。販売価格ではありません。</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "サポート対応とSNS投稿を1つのアプリに。AIが自分のAPIキーで返信を下書きし、承認するまで勝手に送信されることはありません。",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "AI検索対策とSEOを1か所で。ChatGPT、Perplexity、Geminiが自社ブランドをどう語っているかを把握し、Googleの順位を追跡して改善のための施策を実行できます。",
+"{0} days free": "{0}日間無料",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0}日間無料</t0><t1>投資家を募集中</t1>",
+"{0} days free · looking for investors": "{0}日間無料 · 投資家を募集中"
 }

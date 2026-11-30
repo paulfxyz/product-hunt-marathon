@@ -1195,5 +1195,10 @@
 "· log closed Sat {0} Nov": "· குறிப்பேடு முடிவுற்றது: சனி {0} நவம்பர்",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "“திறந்த மூல, இலவசப் படைப்புகளுக்கு, பணம் செலுத்தி விளம்பரப்படுத்தப்படும் வணிக ரீதியான அறிமுகங்களுக்கு நாம் கொடுக்கும் கவனத்தையாவது தர வேண்டும்.”",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>ஒவ்வொரு பதிப்பிற்குமான AI டோக்கன்கள், செலவான நேரங்கள் மற்றும் பிற கம்ப்யூட், மார்க்கெட்டிங் மற்றும் ஹோஸ்டிங் செலவுகள். இது விலை அல்ல.</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>ஒவ்வொரு பதிப்பிற்குமான AI டோக்கன்கள், செலவான நேரங்கள் மற்றும் பிற கம்ப்யூட், மார்க்கெட்டிங் மற்றும் ஹோஸ்டிங் செலவுகள். இது விலை அல்ல.</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "வாடிக்கையாளர் ஆதரவு பெட்டியும் சமூக ஊடகப் பதிவுகளும் ஒரே செயலியில். AI உங்கள் சொந்த key கொண்டு ஒவ்வொரு பதிலையும் வரைவு செய்யும். நீங்கள் ஒப்புதல் அளிக்கும் வரை எதுவும் அனுப்பப்படாது.",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "AI தேடல் பார்வைத்திறனும் SEO-வும் ஓரிடத்தில். ChatGPT, Perplexity, Gemini உங்கள் பிராண்டைப் பற்றி என்ன சொல்கின்றன என்பதைப் பாருங்கள், உங்கள் Google தரவரிசையைக் கண்காணியுங்கள், அதை மாற்றுவதற்கான திட்டத்தைப் பெறுங்கள்.",
+"{0} days free": "{0} நாட்கள் இலவசம்",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} நாட்கள் இலவசம்</t0><t1>முதலீட்டாளர்களைத் தேடுகிறோம்</t1>",
+"{0} days free · looking for investors": "{0} நாட்கள் இலவசம் · முதலீட்டாளர்களைத் தேடுகிறேன்"
 }

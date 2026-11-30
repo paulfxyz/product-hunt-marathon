@@ -1408,5 +1408,10 @@
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "“עבודה חופשית ובקוד פתוח ראויה לפחות לתשומת הלב שאנו מעניקים להשקות מסחריות שמאחוריהן דחיפה בתשלום.”",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”<t0>Paul Fleury · Field notes</t0>": "״עבודה חופשית ובקוד פתוח ראויה לפחות לאותה תשומת לב שאנו מעניקים להשקות מסחריות הזוכות לדחיפה ממומנת.״<t0>Paul Fleury · רשימות שטח</t0>",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>טוקנים של AI, שעות ומשאבי מחשוב אחרים, שיווק ואחסון בכל סבב פיתוח. לא תג מחיר.</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>טוקנים של AI, שעות ומשאבי מחשוב אחרים, שיווק ואחסון בכל סבב פיתוח. לא תג מחיר.</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "תיבת שירות לקוחות ופרסום ברשתות באפליקציה אחת. ה-AI מנסח כל תשובה עם מפתח API משלכם. שום דבר לא נשלח לפני שאישרתם.",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "נראות במנועי חיפוש מבוססי AI ו-SEO במקום אחד. גלו מה ChatGPT, Perplexity ו-Gemini אומרים על המותג שלכם, עקבו אחר הדירוג ב-Google וקבלו תוכנית פעולה לשיפור.",
+"{0} days free": "{0} ימים חינם",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} ימים חינם</t0><t1>מחפש משקיעים</t1>",
+"{0} days free · looking for investors": "{0} ימים חינם · מחפש משקיעים"
 }

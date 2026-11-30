@@ -1195,5 +1195,10 @@
 "· log closed Sat {0} Nov": "· kumbukumbu ilifungwa Jmosi {0} Nov",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "“Kazi huria ya chanzo wazi inastahili angalau umakini tunaotoa kwa uzinduzi wa kibiashara wenye mtaji wa kuutangaza.”",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>Tokeni za AI, saa na kompyuta nyingine, masoko na hosting kwa kila marudio. Si bei.</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>Tokeni za AI, saa na kompyuta nyingine, masoko na hosting kwa kila marudio. Si bei.</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "Kikasha pokezi cha huduma na machapisho ya mitandao ya kijamii katika programu moja. AI huandaa rasimu ya kila jibu kwa ufunguo wako mwenyewe. Hakuna kinachotumwa hadi uidhinishe.",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "Mwonekano kwenye utafutaji wa AI na SEO sehemu moja. Tazama jinsi ChatGPT, Perplexity na Gemini zinavyozungumzia chapa yako, fuatilia nafasi yako Google na upate mpango wa kuiboresha.",
+"{0} days free": "Siku {0} bila malipo",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>Siku {0} bila malipo</t0><t1>Natafuta wawekezaji</t1>",
+"{0} days free · looking for investors": "Siku {0} bila malipo · Natafuta wawekezaji"
 }

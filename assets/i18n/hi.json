@@ -1195,5 +1195,10 @@
 "· log closed Sat {0} Nov": "· लॉग शनि {0} नवं को बंद हुआ",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "“ओपन-सोर्स और मुफ़्त काम को कम से कम उतना ध्यान तो मिलना ही चाहिए, जितना हम उन कमर्शियल लॉन्च को देते हैं जिनके पीछे पैसे देकर किया गया प्रचार होता है।”",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>हर इटरेशन में AI टोकन, घंटे और अन्य कंप्यूट, मार्केटिंग और होस्टिंग। यह कोई कीमत नहीं है।</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>हर इटरेशन में AI टोकन, घंटे और अन्य कंप्यूट, मार्केटिंग और होस्टिंग। यह कोई कीमत नहीं है।</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "सपोर्ट इनबॉक्स और सोशल पोस्टिंग एक ही ऐप में। AI आपकी अपनी की से हर जवाब का ड्राफ़्ट बनाता है। आपके मंज़ूर करने तक कुछ भी नहीं भेजा जाता।",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "AI सर्च विज़िबिलिटी और SEO एक ही जगह पर। देखें कि ChatGPT, Perplexity और Gemini आपके ब्रांड के बारे में क्या कहते हैं, अपनी Google रैंक ट्रैक करें और उसे बेहतर बनाने का प्लान पाएं।",
+"{0} days free": "{0} दिन मुफ़्त",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>{0} दिन मुफ़्त</t0><t1>निवेशकों की तलाश है</t1>",
+"{0} days free · looking for investors": "{0} दिन मुफ़्त · निवेशकों की तलाश है"
 }

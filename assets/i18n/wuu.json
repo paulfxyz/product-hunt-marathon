@@ -1195,5 +1195,10 @@
 "· log closed Sat {0} Nov": "· 日志结于11月{0}号 礼拜六",
 "“Open-source, free work deserves at least the attention we give to commercial launches with a paid push behind them.”": "“开源个免费作品，起码应当得到阿拉对付费商业上线一样个关注。”",
 "≈ US${0}": "≈ US${0}",
-"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>每轮迭代里个 AI token、工时搭其他算力、营销同托管。勿是个价格。</t0>"
+"≈ US${0} <t0>AI tokens, hours and other compute, marketing and hosting across every iteration. Not a price.</t0>": "≈ US${0} <t0>每轮迭代里个 AI token、工时搭其他算力、营销同托管。勿是个价格。</t0>",
+"Support inbox and social posting in one app. AI drafts each reply with your own key. Nothing is sent until you approve it.": "客服收件箱搭社媒发帖合二为一。AI 用侬自家个密钥起草每条回复。侬勿核准，啥侪勿会发出去。",
+"AI search visibility and SEO in one place. See how ChatGPT, Perplexity and Gemini talk about your brand, track your Google rank and get the plan to change it.": "AI 搜索曝光度搭 SEO 统归一处。看清爽 ChatGPT、Perplexity 搭 Gemini 哪能讲侬个品牌，追踪 Google 排名，外加拿调整方案直接畀侬备好。",
+"{0} days free": "免费体验 {0} 天",
+"<t0>{0} days free</t0><t1>Looking for investors</t1>": "<t0>免费体验 {0} 天</t0><t1>寻找投资人</t1>",
+"{0} days free · looking for investors": "免费体验 {0} 天 · 寻投资人"
 }
